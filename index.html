@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vulkan Tea</title>
+  <meta name="description" />
+  <link rel="stylesheet" href="stylesheets/style.css" />
+  <script src="javascripts/scripts.js" defer></script>
+</head>
+
+<body>
+  <main class="page-content">
+    <section class="hero section-frame" id="hero">
+      <img class="hero-image" src="images/common/hero-scene.png" alt="">
+      <div class="hero__backdrop" aria-hidden="true"></div>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__inner">
+
+        <h1 class="hero-title">
+          <span class="hero-title--vulkan">VULKAN</span><br>
+          <span class="hero-title--tea">TEA</span>
+        </h1>
+        <p class="hero-subtitle">a path to<br />inner peace</p>
+      </div>
+    </section>
+
+    <section class="ticker section-frame section-frame--thin" aria-label="Ретрит">
+      <div class="ticker-track">
+        <p>
+          РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ /
+          РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ /
+        </p>
+        <p aria-hidden="true">
+          РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ /
+          РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ / РЕТРИТ /
+        </p>
+      </div>
+    </section>
+
+    <section class="prediction section-frame" id="prediction">
+      <div class="prediction-card prediction-result-panel">
+        <h2 class="section-title prediction-title">ЧТО ВЫПАДЕТ<br />ТЕБЕ<br />СЕГОДНЯ??</h2>
+        <div class="prediction-visual">
+          <div class="prediction-portrait" aria-hidden="true"></div>
+          <button class="prediction-result" id="prediction-result-button" type="button">
+            <span id="prediction-result-text">нажми на колесо</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="prediction-meta">
+        <p class="prediction-meta-text">
+          地點：博雅教學308（3樓）
+          <span class="prediction-meta-gap"></span>
+          時間：十月日（三）晚上19:00-20:30
+        </p>
+      </div>
+
+      <div class="prediction-card prediction-wheel-panel">
+        <h2 class="section-title prediction-wheel-title">КОЛЕСО<br />ПРЕДСКАЗАНИЙ</h2>
+        <div class="wheel-widget">
+          <button class="wheel-spin-zone" id="wheel-spin-button" type="button" aria-label="Крутить колесо">
+            <div class="wheel-disc" id="wheel-disc">
+              <div class="wheel-center"></div>
+              <div class="wheel-rays" id="wheel-rays"></div>
+            </div>
+          </button>
+          <div class="wheel-pointer" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="chakras section-frame" id="chakras">
+      <div class="chakras-panel">
+        <h2 class="section-title chakras-title">СОЕДИНИ ВСЕ<br />ЧАКРЫ МЕЖДУ<br />СОБОЙ</h2>
+        <div class="chakra-controls">
+          <button class="chakra-button chakra-button--sahasrara" data-chakra="sahasrara" type="button">
+            <img src="images/chakras/chakra-0.png" alt="Сахасрара" />
+          </button>
+          <button class="chakra-button chakra-button--ajna" data-chakra="ajna" type="button">
+            <img src="images/chakras/chakra-1.png" alt="Аджна" />
+          </button>
+          <button class="chakra-button chakra-button--vishuddha" data-chakra="vishuddha" type="button">
+            <img src="images/chakras/chakra-2.png" alt="Вишудха" />
+          </button>
+          <button class="chakra-button chakra-button--anahata" data-chakra="anahata" type="button">
+            <img src="images/chakras/chakra-4.png" alt="Анахата" />
+          </button>
+          <button class="chakra-button chakra-button--manipura" data-chakra="manipura" type="button">
+            <img src="images/chakras/chakra-5.png" alt="Манипура" />
+          </button>
+        </div>
+      </div>
+
+      <div class="chakras-visual">
+        <div class="chakras-contours" aria-hidden="true">
+          <span class="chakras-contour chakras-contour--1"></span>
+          <span class="chakras-contour chakras-contour--2"></span>
+          <span class="chakras-contour chakras-contour--3"></span>
+          <span class="chakras-contour chakras-contour--4"></span>
+          <span class="chakras-contour chakras-contour--5"></span>
+        </div>
+        <div class="chakra-aura chakra-aura--sahasrara" data-aura="sahasrara"></div>
+        <div class="chakra-aura chakra-aura--ajna" data-aura="ajna"></div>
+        <div class="chakra-aura chakra-aura--vishuddha" data-aura="vishuddha"></div>
+        <div class="chakra-aura chakra-aura--anahata" data-aura="anahata"></div>
+        <div class="chakra-aura chakra-aura--manipura" data-aura="manipura"></div>
+        <div class="chakra-aura chakra-aura--svadhisthana" data-aura="svadhisthana"></div>
+        <div class="chakra-aura chakra-aura--muladhara" data-aura="muladhara"></div>
+        <img class="chakras-buddha" src="images/chakras/buddha-full.png" alt="Силуэт Будды" />
+        <div class="chakra-complete" id="chakras-complete-message" hidden>все чакры зажжены</div>
+      </div>
+    </section>
+
+    <section class="tea section-frame" id="tea">
+      <div class="tea-header">
+        <h2 class="section-title tea-title">ПРОВЕДИ СВОЮ<br />ЧАЙНУЮ<br />ЦЕРЕМОНИЮ</h2>
+      </div>
+
+      <div class="tea-scene">
+        <div class="tea-pattern" aria-hidden="true"></div>
+        <img class="tea-lotus" src="images/tea/lotus.png" alt="" aria-hidden="true" />
+
+        <div class="tea-table" id="tea-table" aria-hidden="true">
+          <img class="tea-table__image" src="images/tea/table.webp" alt="Чайный стол" />
+          <div class="tea-cups">
+            <img src="images/tea/cup-small.webp" alt="" />
+            <img src="images/tea/cup-small.webp" alt="" />
+            <img src="images/tea/cup-small.webp" alt="" />
+            <img class="tea-gaiwan" src="images/tea/gaiwan.webp" alt="Гайвань" />
+          </div>
+          <img class="tea-kettle" src="images/tea/kettle.webp" alt="Чайник" />
+          <img class="tea-bowl" src="images/tea/tea-cup-large.webp" alt="Пиала" />
+        </div>
+
+        <div class="tea-fire-wrap">
+          <img class="tea-brazier" src="images/tea/stove.webp" alt="Жаровня" />
+        </div>
+
+        <button class="tea-action tea-action--pour" id="tea-action-pour" type="button">
+          1. РАЗЛЕЙ ЧАЙ<br />ПО ПИАЛАМ
+        </button>
+        <button class="tea-action tea-action--brew" id="tea-action-brew" type="button">
+          2. НАЖМИ,<br />ЧТОБЫ<br />ЗАВАРИТЬ ЧАЙ
+        </button>
+        <button class="tea-action tea-action--transfer" id="tea-action-transfer" type="button">
+          3. НАЖМИ,ЧТОБЫ<br />ПЕРЕЛИТЬ ЧАЙ<br />В ГАЙВАНЬ
+        </button>
+        <button class="tea-action tea-action--heat" id="tea-action-heat" type="button">
+          4. НАЖМИ,<br />ЧТОБЫ<br />НАГРЕТЬ ВОДУ
+        </button>
+      </div>
+
+      <div class="tea-status" id="tea-status">Начни с нагрева воды</div>
+    </section>
+
+    <footer class="footer section-frame section-frame--thin" id="footer">
+      <div class="footer-credit">
+        <span>Дизайн</span>
+        <span>Б25уки03</span>
+        <span>Скранжевская Ксения</span>
+      </div>
+      <div class="footer-credit footer-credit--right">
+        <span>КУРАТОР</span>
+        <span>КАМИЛА РИХТЕР</span>
+      </div>
+    </footer>
+  </main>
+</body>
+
+</html>
